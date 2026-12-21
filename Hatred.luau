@@ -944,7 +944,7 @@ end)
 do
     local options = {
         enabled = false,
-        closeSpam = true,
+        closeSpam = false,
         curves = false,
         compensatePing = true,
         pingFloorMs = 55,
